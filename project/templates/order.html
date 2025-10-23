@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Form Pemesanan - Galaxy Hall</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;500;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.12.0/tsparticles.slim.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+  <div id="tsparticles"></div>
+    <header class="site-header">
+      <div class="logo">Galaxy Hall</div>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/order">Pesan Gedung</a>
+        <a href="/admin">Login Admin</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="form-card">
+        <h2>Form Pemesanan</h2>
+        <form id="order-form">
+          <label>Nama Lengkap <input type="text" name="name" id="name" required></label>
+          <label>Email <input type="email" name="email" id="email" required></label>
+          <label>Nomor Telepon <input type="tel" name="phone" id="phone" required></label>
+          <label>Pilih Gedung
+            <select id="hall-select" name="hall_id" required>
+              <option value="">-- Pilih Gedung --</option>
+            </select>
+          </label>
+          <label>Tanggal Pemesanan <input type="date" name="date" id="date" required></label>
+          <label>Durasi Sewa (hari) <input type="number" min="1" name="duration" id="duration" required></label>
+          <div class="actions">
+            <button class="btn neon" type="submit">Kirim Pemesanan</button>
+          </div>
+        </form>
+        <div id="msg" class="msg"></div>
+      </section>
+    </main>
+
+    <script src="/static/js/script.js"></script>
+  </body>
+  </html>

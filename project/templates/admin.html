@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin - Galaxy Hall</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;500;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.12.0/tsparticles.slim.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+  <div id="tsparticles"></div>
+    <header class="site-header">
+      <div class="logo">Galaxy Hall - Admin</div>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/order">Pesan Gedung</a>
+        <a href="/admin">Login Admin</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="list" id="admin-panel">
+        <h2>Daftar Pemesanan</h2>
+        <div class="table-wrap">
+          <table id="orders-table">
+            <thead>
+              <tr>
+                <th>Nama Pemesan</th>
+                <th>Gedung</th>
+                <th>Tanggal</th>
+                <th>Durasi</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/js/script.js"></script>
+  </body>
+  </html>

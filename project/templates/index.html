@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pemesanan Gedung Galaxy Hall</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;500;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.12.0/tsparticles.slim.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+  <div id="tsparticles"></div>
+    <header class="site-header">
+      <div class="logo">Galaxy Hall</div>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/order">Pesan Gedung</a>
+        <a href="/admin">Login Admin</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Pemesanan Gedung Galaxy Hall</h1>
+        <p>Sentuhan futuristik, layanan profesional. Pilih gedung dan pesan sekarang untuk event tak terlupakan.</p>
+        <a class="btn neon" href="/order">Pesan Sekarang</a>
+      </section>
+
+      <section class="list">
+        <h2>Daftar Gedung</h2>
+        <div class="table-wrap">
+          <table id="halls-table">
+            <thead>
+              <tr>
+                <th>Nama Gedung</th>
+                <th>Kapasitas</th>
+                <th>Harga / Hari</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- rows populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/js/script.js"></script>
+  </body>
+  </html>
